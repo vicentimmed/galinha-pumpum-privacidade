@@ -37,8 +37,8 @@ e o que ele não faz, com os dados de quem joga.</p>
 <ul>
   <li>Não pede nome, e-mail, idade, foto nem nenhum outro dado pessoal.</li>
   <li>Não tem conta, cadastro, bate-papo nem contato com outras pessoas.</li>
-  <li>Não envia dados do jogo para nenhum servidor: nós não temos servidor. O jogo não faz conexões à internet por conta própria.</li>
-  <li>Não mostra anúncios e não usa ferramentas de publicidade, de análise de uso nem de monitoramento.</li>
+  <li>Não envia o seu progresso nem dados do jogo para servidores nossos: nós não temos servidor (as estatísticas de uso e os relatórios de falha, abaixo, vão para o Google).</li>
+  <li>Não mostra anúncios e não usa ferramentas de publicidade.</li>
   <li>Não pede acesso a câmera, microfone, contatos, localização nem aos arquivos do aparelho.</li>
 </ul>
 
@@ -46,6 +46,23 @@ e o que ele não faz, com os dados de quem joga.</p>
 <p>O progresso do jogo (fases vencidas, estrelas, Moedas, enfeites, reforços, vidas, compras já feitas e configurações) fica
 gravado <strong>somente no aparelho</strong>. Desinstalar o app apaga tudo. O placar do jogo é calculado no próprio aparelho,
 com jogadores de exemplo: o app não compara a sua pontuação com a de outras pessoas reais nem a envia a lugar nenhum.</p>
+
+<h3>Relatórios de falha e estatísticas de uso</h3>
+<p>Para consertar defeitos e melhorar o jogo, o app usa duas ferramentas do Google (<strong>Firebase</strong>):</p>
+<ul>
+  <li><strong>Firebase Crashlytics</strong> (relatórios de falha): quando o app quebra, envia um relatório com o tipo de erro, a
+  fase em que a pessoa estava, o modelo do aparelho, a versão do Android e um identificador da instalação do app.</li>
+  <li><strong>Google Analytics para Firebase</strong> (estatísticas de uso): registra, só com números e nomes de motivo, o início e
+  o resultado de cada fase (vitória, derrota, saiu), as compras (qual item e se deu certo, nunca preço nem dados de pagamento) e
+  informações técnicas que o Analytics coleta sozinho (identificador da instalação, modelo do aparelho, versão do Android,
+  idioma, país aproximado e duração das sessões).</li>
+</ul>
+<p>Esses dados não incluem nome, e-mail nem nada que você digite, e <strong>não usam o ID de publicidade</strong>. Os eventos de
+uso são guardados por até 2 meses e os relatórios de falha pelo prazo padrão do Crashlytics (90 dias). O Google trata esses
+dados como nosso prestador de serviço, pela <a href="https://policies.google.com/privacy">política de privacidade do Google</a>.
+<strong>Na União Europeia, no Espaço Econômico Europeu, no Reino Unido e na Suíça, o Google Analytics fica desligado</strong>:
+o app não registra estatísticas de uso nesses países (só os relatórios de falha, que existem para o app funcionar). Desinstalar
+o app interrompe a coleta.</p>
 
 <h3>Compras</h3>
 <p>Moedas e pacotes do jogo podem ser comprados com dinheiro de verdade. O pagamento é feito inteiramente pela
@@ -61,7 +78,7 @@ crianças. Se você é responsável por uma criança e acredita que ela usou o a
 
 <h3>Os seus direitos</h3>
 <p>Nós não guardamos dados pessoais seus: o que o jogo grava fica no seu aparelho, e você apaga desinstalando o app.
-Os dados de pagamento ficam com a Google, e você pode exercer os seus direitos (acesso, correção, exclusão, oposição, nos
+Os dados de pagamento, os relatórios de falha e as estatísticas de uso ficam com o Google, e você pode exercer os seus direitos (acesso, correção, exclusão, oposição, nos
 termos da LGPD, do GDPR e de leis parecidas) pelas ferramentas dela em
 <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com</a> ou falando conosco.</p>
 
@@ -83,8 +100,8 @@ for people <strong>13 and older</strong>. This page explains what the app does, 
 <ul>
   <li>It does not ask for a name, email, age, photo or any other personal information.</li>
   <li>It has no account, sign-up, chat or contact with other people.</li>
-  <li>It sends no game data to any server: we have no server. The game does not connect to the internet on its own.</li>
-  <li>It shows no ads and uses no advertising, usage-analytics or tracking tools.</li>
+  <li>It sends your progress and game data to no servers of ours: we have no server (usage statistics and crash reports, below, go to Google).</li>
+  <li>It shows no ads and uses no advertising tools.</li>
   <li>It does not ask for access to the camera, microphone, contacts, location or the device's files.</li>
 </ul>
 
@@ -92,6 +109,23 @@ for people <strong>13 and older</strong>. This page explains what the app does, 
 <p>Game progress (levels won, stars, Coins, decorations, boosters, lives, purchases already made and settings) is stored
 <strong>only on the device</strong>. Uninstalling the app deletes it all. The game's leaderboard is computed on the device
 itself, with sample players: the app does not compare your score with real people's and does not send it anywhere.</p>
+
+<h3>Crash reports and usage statistics</h3>
+<p>To fix defects and improve the game, the app uses two Google tools (<strong>Firebase</strong>):</p>
+<ul>
+  <li><strong>Firebase Crashlytics</strong> (crash reports): when the app crashes, it sends a report with the type of error, the
+  level the player was on, the device model, the Android version and an app-installation identifier.</li>
+  <li><strong>Google Analytics for Firebase</strong> (usage statistics): records, with numbers and reason names only, the start and
+  result of each level (win, loss, quit), purchases (which item and whether it succeeded, never the price or payment data), plus
+  technical information Analytics collects on its own (an installation identifier, device model, Android version, language,
+  approximate country and session length).</li>
+</ul>
+<p>This data includes no name, email or anything you type, and it <strong>does not use the advertising ID</strong>. Usage events are
+kept for up to 2 months and crash reports for the standard Crashlytics period (90 days). Google processes this data as our
+service provider, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. <strong>In the European
+Union, the European Economic Area, the United Kingdom and Switzerland, Google Analytics is turned off</strong>: the app records
+no usage statistics in those countries (only crash reports, which exist so the app works). Uninstalling the app stops the
+collection.</p>
 
 <h3>Purchases</h3>
 <p>Coins and packs in the game can be bought with real money. Payment is handled entirely by <strong>Google Play</strong>; the
@@ -106,7 +140,7 @@ children. If you are responsible for a child and believe they used the app, writ
 
 <h3>Your rights</h3>
 <p>We do not keep personal data about you: what the game stores stays on your device, and you delete it by uninstalling the
-app. Payment data stays with Google, and you can exercise your rights (access, correction, deletion, objection, under
+app. Payment data, crash reports and usage statistics stay with Google, and you can exercise your rights (access, correction, deletion, objection, under
 the LGPD, the GDPR and similar laws) through its tools at
 <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com</a> or by contacting us.</p>
 
